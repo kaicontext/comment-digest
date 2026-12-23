@@ -1,6 +1,6 @@
 # Evidence
 
-Demo repository: https://github.com/kaicontext/comment-digest (private). Pull request: https://github.com/kaicontext/comment-digest/pull/1
+Demo repository: https://github.com/kaicontext/comment-digest (public). Pull request: https://github.com/kaicontext/comment-digest/pull/1
 
 The code is original and has no production code or identifiers. The bug was put in on purpose.
 

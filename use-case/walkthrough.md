@@ -16,6 +16,6 @@ Before recording:
 
 - Hide other tabs, bookmarks, notifications and account menus.
 - Don't open other Kai repositories.
-- Don't show the "How I reviewed it" part of the follow-up review. It mentions auto-approval, which we haven't announced.
+- For the walkthrough, focus on the relevant finding and the fixed status. The original review says any auto-approval was shadow mode; no approval was made.
 
 The same steps can be reused for the tutorials in #31 to #35.
