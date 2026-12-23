@@ -1,5 +1,3 @@
-import { quote } from "./quote.js";
-
 // Picks the comments that fit in `budget` characters, newest first.
 // Each comment costs its quoted length plus the newline that follows it.
 export function selectComments(comments, budget) {
@@ -7,7 +5,7 @@ export function selectComments(comments, budget) {
   const chosen = [];
   let remaining = budget;
   for (const comment of newestFirst) {
-    const cost = quote(comment.text).length + 1;
+    const cost = comment.text.trimEnd().length + 3;
     if (cost > remaining) continue;
     chosen.push(comment);
     remaining -= cost;
