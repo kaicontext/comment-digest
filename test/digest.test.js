@@ -29,3 +29,10 @@ test("the digest stays under the limit", () => {
   const comments = Array.from({ length: 30 }, (_, i) => c(`comment ${i}`, i));
   assert.ok(buildDigest("Roadmap", comments, 200).length <= 200);
 });
+
+test("the digest stays under the limit when comments have several lines", () => {
+  const steps = Array.from({ length: 10 }, (_, i) => `step ${i}`).join("\n");
+  const comments = Array.from({ length: 10 }, (_, i) => c(steps, i));
+  const { length } = buildDigest("Roadmap", comments, 200);
+  assert.ok(length <= 200, `digest is ${length} characters, limit is 200`);
+});
